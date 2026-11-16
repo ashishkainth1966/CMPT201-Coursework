@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/cmpt201/CMPT201-Coursework/lab8/src/lab8.c" "CMakeFiles/main.dir/src/lab8.c.o" "gcc" "CMakeFiles/main.dir/src/lab8.c.o.d"
+  "/home/cmpt201/CMPT201-Coursework/lab8_new/src/lab8.c" "CMakeFiles/main.dir/src/lab8.c.o" "gcc" "CMakeFiles/main.dir/src/lab8.c.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

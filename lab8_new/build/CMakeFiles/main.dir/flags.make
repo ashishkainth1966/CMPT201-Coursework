@@ -4,7 +4,7 @@
 # compile C with /usr/bin/clang
 C_DEFINES = 
 
-C_INCLUDES = -I/home/cmpt201/CMPT201-Coursework/lab8/include
+C_INCLUDES = -I/home/cmpt201/CMPT201-Coursework/lab8_new/include
 
 C_FLAGS = -g -fsanitize=thread -g -O1 -pthread
 

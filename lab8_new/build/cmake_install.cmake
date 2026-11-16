@@ -1,4 +1,4 @@
-# Install script for directory: /home/cmpt201/CMPT201-Coursework/lab8
+# Install script for directory: /home/cmpt201/CMPT201-Coursework/lab8_new
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/cmpt201/CMPT201-Coursework/lab8/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/cmpt201/CMPT201-Coursework/lab8_new/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
