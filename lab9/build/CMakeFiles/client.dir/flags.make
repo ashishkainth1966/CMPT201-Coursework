@@ -6,5 +6,5 @@ C_DEFINES =
 
 C_INCLUDES = 
 
-C_FLAGS = -fsanitize=thread -g -O1 -pthread
+C_FLAGS = -fsanitize=address -g -O1 -pthread
 

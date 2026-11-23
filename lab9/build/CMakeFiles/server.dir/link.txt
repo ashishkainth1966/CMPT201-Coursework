@@ -1,1 +1,1 @@
-/usr/bin/clang -fsanitize=thread -g -O1 -pthread CMakeFiles/server.dir/server.c.o -o server 
+/usr/bin/clang -fsanitize=address -g -O1 -pthread CMakeFiles/server.dir/server.c.o -o server 
