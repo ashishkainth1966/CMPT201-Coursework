@@ -1,3 +1,22 @@
+// Task 3: Edit the Message and Signature
+// Try editing each message just a little and see if it still passes verification.
+// Try something small, like changing a character to upper case.
+// Ans: I edited the three messages .txt files by changing a few characters or by adding a few words
+// in them. After editing all the test files and running the executable again, I got the message
+//"Do not trust message i" where i was 1, 2 and 3. This shows that all my messages failed the
+// verification.
+
+// Try editing the signature a little (may be easiest in code to just change a value in the array
+// after you have read it in vs editing the binary signature file). Does it detect an error?
+// Ans: I changed my signature in the verify(const char *message_path, const char *sign_path,
+// EVP_PKEY *pubkey) function by setting signature[4] = 0. After compiling again and running the
+// executable, I got the message "Do not trust message i" where i was 1, 2 and 3. This indicates
+// that all my messages failed the verification process.
+
+// Try editing the public key a little and see if it still passes verification.
+// Ans: I edited the Public_key.pem to edit the public key. After editing the public key, the
+// verification process did not pass.
+
 #include <openssl/err.h>
 #include <openssl/evp.h>
 #include <openssl/pem.h>
